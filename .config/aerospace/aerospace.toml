@@ -1,5 +1,11 @@
+# See: https://nikitabobko.github.io/AeroSpace/guide#config-version
+config-version = 2
+
 start-at-login = true
 enable-normalization-flatten-containers = false
+
+# Since config-version 2, workspaces are no longer implicitly kept alive by bindings
+persistent-workspaces = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"]
 
 [mode.main.binding]
 cmd-h = 'focus left'
